@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NextGen Services | Local Services You Can Trust</title>
+  <style>
+    :root {
+      --green: #2ecc71;
+      --blue: #1f6ae1;
+      --dark: #111111;
+      --gray: #f2f2f2;
+      --text-gray: #555555;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: white;
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    header {
+      background: white;
+      border-bottom: 1px solid #ddd;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 1.6rem;
+      color: var(--blue);
+    }
+
+    nav a {
+      margin-left: 25px;
+      text-decoration: none;
+      color: var(--dark);
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: var(--green);
+    }
+
+    .hero {
+      background: linear-gradient(to right, var(--blue), var(--green));
+      color: white;
+      padding: 80px 40px;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: auto;
+      font-size: 1.1rem;
+    }
+
+    .hero button {
+      margin-top: 25px;
+      padding: 15px 30px;
+      border: none;
+      background: white;
+      color: var(--blue);
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .hero button:hover {
+      background: #eaeaea;
+    }
+
+    section {
+      padding: 60px 40px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h3 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 40px;
+      color: var(--blue);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .service-card {
+      background: var(--gray);
+      padding: 25px;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .service-card h4 {
+      margin-bottom: 10px;
+      color: var(--green);
+    }
+
+    .service-card p {
+      color: var(--text-gray);
+      font-size: 0.95rem;
+    }
+
+    .contact {
+      background: var(--gray);
+      border-radius: 10px;
+      padding: 40px;
+    }
+
+    .contact form {
+      display: grid;
+      gap: 15px;
+      max-width: 500px;
+      margin: auto;
+    }
+
+    .contact input,
+    .contact textarea {
+      padding: 12px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+
+    .contact button {
+      background: var(--blue);
+      color: white;
+      border: none;
+      padding: 12px;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .contact button:hover {
+      background: var(--green);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: white;
+      margin-top: 60px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+      }
+
+      nav {
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>NextGen Services</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>Reliable Local Services — The Next Generation</h2>
+    <p>
+      From lawn care and pet walking to pressure washing and tutoring, NextGen Services
+      provides professional, affordable help you can trust.
+    </p>
+    <button onclick="document.getElementById('contact').scrollIntoView()">Get a Free Quote</button>
+  </section>
+
+  <section id="services">
+    <h3>Our Services</h3>
+    <div class="services-grid">
+      <div class="service-card">
+        <h4>Pet Walking</h4>
+        <p>Safe, reliable walks to keep your pets happy and healthy.</p>
+      </div>
+      <div class="service-card">
+        <h4>Car Washing</h4>
+        <p>Exterior and interior cleaning for a spotless ride.</p>
+      </div>
+      <div class="service-card">
+        <h4>Lawn Care & Gardening</h4>
+        <p>Mowing, trimming, weeding, and garden maintenance.</p>
+      </div>
+      <div class="service-card">
+        <h4>Tutoring</h4>
+        <p>Personalized academic help for students of all ages.</p>
+      </div>
+      <div class="service-card">
+        <h4>Pressure Washing</h4>
+        <p>Sidewalks, siding, and outdoor surfaces cleaned safely.</p>
+      </div>
+      <div class="service-card">
+        <h4>Gutter & Trash Bin Cleaning</h4>
+        <p>Remove debris, odors, and buildup with ease.</p>
+      </div>
+      <div class="service-card">
+        <h4>Window Washing</h4>
+        <p>Crystal-clear windows for homes and small businesses.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h3>Contact Us</h3>
+    <div class="contact">
+      <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea rows="5" placeholder="What service do you need?" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 NextGen Services. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
